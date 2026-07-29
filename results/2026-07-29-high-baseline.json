@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "evidence_date": "2026-07-29",
+  "route": {
+    "provider": "openai-codex",
+    "model": "gpt-image-2-high",
+    "quality": "high",
+    "aspect_ratio": "portrait",
+    "reported_requested_size": "1024x1536"
+  },
+  "source_images": {
+    "count": 3,
+    "published": false,
+    "note": "Private identity references remain outside Git"
+  },
+  "outputs": [
+    {
+      "file": "openai_codex_gpt-image-2-high_20260729_044918_cef11e36.png",
+      "sha256": "f69076d2abc90818f99a34b0f70d477d26328ecf0b16419f53d0ff8e9af63bb2",
+      "actual_dimensions": "941x1672",
+      "qa_verdict": "NOT_REVIEWED"
+    },
+    {
+      "file": "openai_codex_gpt-image-2-high_20260729_045013_9793d7b1.png",
+      "sha256": "cd2c98dc171ae9b2b9cd201632cb35bc74ee9b27ac6fd47b2a26ad8676d6a5ba",
+      "actual_dimensions": "941x1672",
+      "qa_verdict": "NOT_REVIEWED"
+    },
+    {
+      "file": "openai_codex_gpt-image-2-high_20260729_045109_17d388a8.png",
+      "sha256": "b96fdc62468f63bff9f8735789634ff7df8ed3f36b9f0cca86b5d0a798a62cfc",
+      "actual_dimensions": "941x1672",
+      "qa_verdict": "NOT_REVIEWED"
+    }
+  ],
+  "acceptance": {
+    "high_route": "PASS",
+    "png_readable": "PASS",
+    "exact_pixel_size": "FAIL",
+    "visual_qa": "NOT_RUN"
+  }
+}

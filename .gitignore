@@ -1,0 +1,29 @@
+# Secrets and local profiles
+.env
+*.key
+*.pem
+config.yaml
+credentials/
+oauth/
+
+# Private image inputs and generated binaries
+private/
+artifacts/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Test/cache
+.pytest_cache/
+.coverage
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/

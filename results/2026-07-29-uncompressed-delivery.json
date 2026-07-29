@@ -1,0 +1,30 @@
+{
+  "date": "2026-07-29",
+  "status": "PASS",
+  "scope": "Telegram uncompressed image delivery",
+  "source_artifact": {
+    "format": "PNG",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 2351291,
+    "sha256": "c3f24fd4f10eec5458afa0dd7d40837d792e4bf4c30692d3881427c35c9b66e9"
+  },
+  "delivery_contract": {
+    "directive": "[[as_document]]",
+    "telegram_method": "sendDocument",
+    "native_photo_method_forbidden": "sendPhoto"
+  },
+  "evidence": {
+    "live_send_success": true,
+    "live_message_identifier_persisted": false,
+    "isolated_transport_method": "send_document",
+    "isolated_transport_bytes": 2351291,
+    "isolated_transport_sha256_match": true,
+    "send_photo_called": false
+  },
+  "privacy": {
+    "chat_id_stored": false,
+    "bot_token_stored": false,
+    "image_stored_in_repository": false
+  }
+}

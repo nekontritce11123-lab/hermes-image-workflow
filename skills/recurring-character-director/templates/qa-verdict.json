@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "scene_id": "replace-with-scene-slug",
+  "candidate_id": "replace-with-candidate-id",
+  "compared_source_view_ids": [],
+  "verdict": "HOLD",
+  "hard_gates": [
+    {
+      "id": "ID-01",
+      "status": "UNEVALUATED",
+      "evidence": ""
+    },
+    {
+      "id": "PHYS-01",
+      "status": "UNEVALUATED",
+      "evidence": ""
+    }
+  ],
+  "scores": {
+    "identity": 0,
+    "multi_view_consistency": 0,
+    "proportions_construction": 0,
+    "physical_plausibility": 0,
+    "material_outfit_props": 0,
+    "prompt_adherence": 0,
+    "reference_discipline_edit_locality": 0
+  },
+  "failure_modes": [],
+  "human_approval_required": true,
+  "human_approval_status": "pending"
+}

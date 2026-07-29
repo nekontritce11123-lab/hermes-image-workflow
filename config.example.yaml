@@ -1,0 +1,48 @@
+image_gen:
+  provider: openai-codex
+  model: gpt-image-2-high
+
+platforms:
+  telegram:
+    extra:
+      # Existing topic policies keep their own domain toolsets and prompts.
+      # Add only image_gen and the two image skills where absent.
+      dm_topics:
+        - chat_id: REPLACE_WITH_TELEGRAM_CHAT_ID
+          topics:
+            - thread_id: REPLACE_WITH_THREAD_ID
+              name: Example topic
+              policy:
+                version: 1
+                toolsets:
+                  - file
+                  - vision
+                  - image_gen
+                  - skills
+                  - memory
+                skills:
+                  - image-generation-director
+                  - recurring-character-director
+                memory: true
+
+      # Exact chat allowlist. Wildcards are intentionally unsupported.
+      topic_policy_default:
+        chat_ids:
+          - REPLACE_WITH_TELEGRAM_CHAT_ID
+        name: Default Telegram topic
+        policy:
+          version: 1
+          toolsets:
+            - file
+            - vision
+            - image_gen
+            - skills
+            - todo
+            - memory
+            - session_search
+            - clarify
+          skills:
+            - image-generation-director
+            - recurring-character-director
+            - verification-before-completion
+          memory: true

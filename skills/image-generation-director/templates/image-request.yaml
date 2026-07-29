@@ -1,0 +1,82 @@
+schema_version: 1
+request_id: "replace-with-stable-slug"
+status: draft
+
+mode: "RESTYLE_EXISTING | CREATE_FROM_ZERO | PRESERVE_IDENTITY | EDIT_BASE | MULTI_SOURCE_COMPOSITION"
+rendering_profile: "STYLIZED_ART | POLISHED_PHOTOREAL | DOCUMENTARY_NATURAL | EVERYDAY_LIVED_IN"
+
+goal:
+  deliverable: null
+  success_criterion: null
+
+sources:
+  primary_image:
+    path_or_url: null
+    role: null
+    allowed_transfer: []
+    must_not_copy: []
+  reference_images: []
+
+content:
+  subjects: []
+  exact_subject_count: null
+  action: null
+  setting: null
+  required_objects: []
+
+preserve: []
+change: []
+
+style_contract:
+  source: "visual_reference | textual | none"
+  medium: []
+  edge_and_line: []
+  shape_language: []
+  palette_relationships: []
+  texture_material: []
+  lighting_logic: []
+  depth_perspective: []
+  detail_density: []
+  finish_imperfections: []
+
+composition:
+  aspect_ratio: null
+  viewpoint: null
+  crop: null
+  subject_zones: []
+  negative_space: null
+
+realism_contract:
+  profile: null
+  positive_signals: []
+  prohibited_camera_signals: []
+
+physical_contract:
+  gravity_direction: down
+  material_classes: []
+  load_bearing_parts: []
+  non_load_bearing_parts: []
+  supports: []
+  contact_points: []
+  allowed_deformation: []
+  forbidden_states: []
+  stylized_physics_exception: false
+
+generation_plan:
+  wave_profile: "FAST_SINGLE | STRICT_EDIT | BEST_OF_STANDARD | DIVERGENT_OPTIONS | CONTROL_GAP"
+  first_wave_candidates: 1
+  corrective_wave_candidates: 0
+  total_call_cap: 1
+  parallel_safe: false
+
+prohibited: []
+
+active_generation_route:
+  provider_model_label: null
+  output_tier: null
+  candidate_budget: 1
+
+qa:
+  hard_gates: []
+  verdict: HOLD
+  failure_modes: []

@@ -1,0 +1,28 @@
+schema_version: 2
+character_id: "replace-with-stable-slug"
+canon_version: 1
+references:
+  - order: 1
+    reference_id: null
+    path_or_url: null
+    role: IDENTITY
+    provenance: "real_source | deterministic_crop | generated_candidate"
+    parent_source_id: null
+    view:
+      azimuth: unknown
+      elevation: unknown
+      crop: unknown
+      visible_coverage: []
+      occluded: []
+    evidence_confidence: unknown
+    approval_status: pending
+    priority: critical
+    allowed_transfer:
+      - defining identity geometry
+      - stable colors
+    must_not_copy:
+      - background
+      - camera
+      - temporary props
+    conflicts: []
+notes: []

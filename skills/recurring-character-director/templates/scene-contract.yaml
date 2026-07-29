@@ -1,0 +1,59 @@
+schema_version: 2
+scene_id: "replace-with-scene-slug"
+character_canon_versions: []
+mode: "new_scene | edit_master | composition_sensitive"
+
+active_generation_route:
+  provider_model_label: null
+  output_tier: null
+  aspect_ratio: null
+  call_budget: 1
+
+parallel_generation:
+  wave_profile: "FAST_SINGLE | STRICT_EDIT | BEST_OF_STANDARD | DIVERGENT_OPTIONS | CONTROL_GAP"
+  first_wave_candidates: 1
+  corrective_wave_candidates: 0
+  total_call_cap: 1
+
+inputs:
+  primary_image:
+    path_or_url: null
+    source_view_id: null
+    role: "IDENTITY | BASE | COMPOSITION"
+    allowed_transfer: []
+    must_not_copy: []
+  reference_images: []
+
+hard_requirements:
+  - id: ID-01
+    requirement: preserve approved identity source set
+  - id: COUNT-01
+    requirement: exact subject count
+
+scale_and_composition:
+  normalized_scales: {}
+  common_ground_line: false
+  depth_plane_notes: []
+  subject_zones: []
+
+physical_contract:
+  gravity_direction: down
+  load_bearing_parts: []
+  non_load_bearing_parts: []
+  supports: []
+  contact_points: []
+  allowed_deformation: []
+  forbidden_states: []
+  stylized_physics_exception: false
+
+preserve: []
+change_only: null
+allowed_variables: []
+style_preferences: []
+forbidden_changes: []
+
+review:
+  hard_gate_ids: []
+  compare_source_view_ids: []
+  physical_qa_required: false
+  human_approval_required: true

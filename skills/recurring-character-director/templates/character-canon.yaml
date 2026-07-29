@@ -1,0 +1,74 @@
+schema_version: 2
+character_id: "replace-with-stable-slug"
+version: 1
+status: draft
+object_class: "humanoid | knitted_toy | plush_toy | animal_creature | robot_product | flat_mascot | hybrid"
+
+identity_source_set:
+  primary_anchor_id: null
+  real_sources: []
+  generated_candidate_views: []
+  source_set_preserved: true
+  rights_status: unconfirmed
+
+multi_view:
+  registered_views: []
+  coverage:
+    front_identity: unknown
+    full_silhouette: unknown
+    left_side: unknown
+    right_side: unknown
+    back: unknown
+    material_detail: unknown
+    construction_detail: unknown
+    physical_rest_shape: unknown
+  cross_view_invariants: []
+  angle_specific_traits: []
+  state_variables: []
+  conflicts: []
+
+scale:
+  normalized_height: 1.0
+  normalized_width: null
+  head_to_body_ratio: null
+  notes: []
+
+evidence:
+  visible_invariants: []
+  visible_variables: []
+  unknowns: []
+  prohibited: []
+  approved_designs: []
+
+identity_dimensions:
+  silhouette: []
+  proportions: []
+  material_surface: []
+  stable_color_blocks: []
+  construction_attachment: []
+  distinctive_marks: []
+  recurring_outfit_accessories: []
+  class_specific: []
+
+physical_behavior:
+  part_material_classes: []
+  load_bearing_parts: []
+  non_load_bearing_parts: []
+  supports: []
+  rest_shape: []
+  allowed_deformation: []
+  gravity_behavior: []
+  forbidden_states: []
+  stylized_physics_exception: false
+
+references: []
+
+approval:
+  canon_approved_by_user: false
+  approved_at: null
+  notes: []
+
+revision_log:
+  - version: 1
+    change: initial draft from real identity source set
+    approval: pending
